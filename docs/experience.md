@@ -12,7 +12,7 @@ CHECKLIST FOR THIS PAGE:
 -->
 
 # Experience & Education
-markdown
+
 ## Work Experience
 
 <div class="timeline" markdown>
