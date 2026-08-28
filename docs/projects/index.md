@@ -19,16 +19,15 @@ A selection of my geospatial projects. Click any card to see the full write-up.
 <div class="grid" markdown>
 
 <div class="project-card" markdown>
-![](../assets/images/placeholder-project.png)
+![](../assets/images/placeholder-project2.png)
 
-**[Sample Project](sample-project.md)**
+**land-use-land-cover-change(land-use-land-cover-change.md)**
 
-[YOUR PROJECT DESCRIPTION — one or two sentences: what you did, what data you used,
-and what you found or built.]
+Mapped and quantified land use/land cover change in the Mumbwa Game Management Area across 2010, 2015, 2020, and 2022 using Landsat 7 and 8 imagery, with the goal of identifying exactly where change was occurring to inform policymakers on land management decisions.
 
-`[TOOL 1]` `[TOOL 2]` `[TOOL 3]`
+`GEE` `ARCGIS` 
 
-[View Project →](sample-project.md){ .md-button }
+[View Project →](land-use-land-cover-change.md){ .md-button }
 </div>
 
 <div class="project-card" markdown>
